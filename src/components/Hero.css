@@ -143,7 +143,8 @@
     }
 
     .btn-primary,
-    .btn-secondary {
+    .btn-secondary,
+    .btn-resume {
         width: 100%;
         margin-bottom: 0.5rem;
     }
